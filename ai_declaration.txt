@@ -1,0 +1,7 @@
+AI Usage Declaration
+I used Lucide icons(SVG) in the HTML for features,pricing checkmarks,and footer social icons.
+Copied SVG code directly from lucide.dev instead of creating custom icons.Saved time during the 1-hour task.
+No AI tools used. All code written manually while checking Figma design.
+
+Screen recording is around 1 hour 15 minutes and shows all the work completed up to that point.
+after recording i have refined some tags...somwwhere tags were not closed./that thats styling not properly done....just closed the tags some typo in classname in styles.css apart from havenot modified in the code
